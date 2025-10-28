@@ -1,0 +1,47 @@
+<body>
+  <header>
+    <div class="branding">
+      <img src="logo.png" alt="Logo Sementes do Amanhã" width="120" />
+      <h1>Sementes do Amanhã</h1>
+      <p class="tagline">Educação ambiental e voluntariado perto de você</p>
+    </div>
+
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="cadastro.html">Cadastro / Doações</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Sobre a ONG</h2>
+      <p>
+        A Sementes do Amanhã é uma organização sem fins lucrativos que promove
+        educação ambiental em escolas e comunidades, plantios urbanos e
+        oficinas de conscientização.
+      </p>
+    </section>
+
+    <section id="voluntarios">
+      <h2>Voluntários</h2>
+      <img src="voluntarios.jpg" alt="Voluntários" width="300">
+    </section>
+
+    <section id="doacoes">
+      <h2>Doações</h2>
+      <img src="doacoes.jpg" alt="Doações" width="300">
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="ano"></span> Sementes do Amanhã — Todos os direitos reservados.</p>
+    <p><a href="projetos.html">Conheça nossos projetos</a> — <a href="cadastro.html">Cadastre-se</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
